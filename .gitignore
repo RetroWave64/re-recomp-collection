@@ -1,0 +1,8 @@
+# The games' native libraries and everything collected from the game repositories: they hold
+# game code, so they are never committed or shared.
+build/
+out/
+*.apk
+*.so
+local.properties
+.gradle/
